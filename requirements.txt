@@ -1,0 +1,5 @@
+# No packages are needed. Everything uses the Python 3.12 standard library
+# (sqlite3, urllib, csv, json, argparse, unittest). Nothing to install.
+#
+# Optional external program (not a Python package): pdftotext (poppler), used only when REBUILDING the knowledge layer
+# from the Walden PDF. outputs/walden_pages.json caches the page text, so even that is not needed once it exists.

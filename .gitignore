@@ -1,0 +1,23 @@
+# Assignment data - never upload to GitHub
+data/
+
+# Private derived material - quotes ids, names and message text from the
+# assignment data, or is generated from it. Review before any public sharing.
+docs/
+outputs/
+
+# Python environments
+.venv/
+venv/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor settings
+.vscode/
